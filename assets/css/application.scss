@@ -339,6 +339,46 @@ strong {
 .license-types td .license-marker,
 .license-types dd .license-marker { font-size: 0.8125rem; }
 
+/* The appendix table has 14 columns and is up to ~880px wide with horizontal
+   header labels (German), so the page scrolled sideways on phones and tablets.
+   Below 900px, set the column labels vertically and tighten the spacing so the
+   whole table fits the screen (300px at a 320px viewport). */
+@media (max-width: 900px) {
+  .license-types table { width: 100%; border-spacing: 1px; }
+  .license-types table th[scope="col"] { padding: 0 1px; vertical-align: bottom; }
+  .license-types table th[scope="col"] a {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+    line-height: 1.1;
+    /* Fill the header cell so the link is easier to tap. */
+    display: block;
+    width: 100%;
+    padding: 6px 0;
+  }
+  .license-types table td { padding: 1px; }
+  .license-types table th[scope="row"] { padding: 2px 3px; }
+  /* The sticky header row is taller here; keep the rows from showing through. */
+  .license-types table tr:first-child { background: var(--backgroundColor) !important; }
+}
+
+/* Tooltips of the last columns open towards the table, not past its edge, so
+   they do not make the page wider. */
+.license-types td:nth-last-child(-n+4) .hint--bottom:after {
+  transform: translateX(-100%);
+  margin-left: 12px;
+}
+.license-types td:nth-last-child(-n+4) .hint--bottom:hover:after {
+  transform: translateX(-100%) translateY(8px);
+}
+[dir="rtl"] .license-types td:nth-last-child(-n+4) .hint--bottom:after {
+  transform: none;
+  margin-left: -12px;
+}
+[dir="rtl"] .license-types td:nth-last-child(-n+4) .hint--bottom:hover:after {
+  transform: translateY(8px);
+}
+
 .license-permissions .license-marker { color: #298625; }
 .license-conditions .license-marker { color: #0d648a; }
 .license-limitations .license-marker { color: #812a28; }
