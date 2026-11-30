@@ -348,6 +348,8 @@ strong {
   .license-types table th[scope="col"] { padding: 0 1px; vertical-align: bottom; }
   .license-types table th[scope="col"] a {
     writing-mode: vertical-rl;
+    /* Lay CJK glyphs sideways too, so the rotation does not turn them upside down. */
+    text-orientation: sideways;
     transform: rotate(180deg);
     white-space: nowrap;
     line-height: 1.1;
