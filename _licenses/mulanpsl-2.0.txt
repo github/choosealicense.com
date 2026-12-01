@@ -100,8 +100,8 @@ limitations:
 
 3， 请将如下声明文本放入每个源文件的头部注释中。
 
-Copyright (c) [Year] [name of copyright holder]
-[Software Name] is licensed under Mulan PSL v2.
+Copyright (c) [year] [fullname]
+[project] is licensed under Mulan PSL v2.
 You can use this software according to the terms and conditions of the Mulan
 PSL v2.
 You may obtain a copy of Mulan PSL v2 at:
@@ -213,8 +213,8 @@ License in the first directory of your software package;
 iii. Attach the statement to the appropriate annotated syntax at the
 beginning of each source file.
 
-Copyright (c) [Year] [name of copyright holder]
-[Software Name] is licensed under Mulan PSL v2.
+Copyright (c) [year] [fullname]
+[project] is licensed under Mulan PSL v2.
 You can use this software according to the terms and conditions of the Mulan
 PSL v2.
 You may obtain a copy of Mulan PSL v2 at:
