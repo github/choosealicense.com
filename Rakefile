@@ -27,13 +27,12 @@ end
 
 task :approved_licenses do
   require './spec/spec_helper'
-  approved = approved_licenses
-  approved.select! { |l| spdx_ids.include?(l) }
+  approved = approved_licenses & spdx_ids.map(&:downcase)
   puts "#{approved.count} approved licenses:"
   puts approved.join(', ')
   puts "\n"
 
-  potential = approved - licenses.map { |l| l['id'] }
+  potential = approved - licenses.map { |l| l['spdx-lcase'] }
   puts "#{potential.count} potential additions:"
   puts potential.join(', ')
 end
