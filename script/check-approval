@@ -12,7 +12,7 @@ require 'fuzzy_match'
 
 # Display usage instructions
 if ARGV.count != 1
-  puts File.read(__FILE__).scan(/^# .*/)[0...3].join("\n").gsub(/^# /, '')
+  puts File.read(__FILE__).scan(/^# .*/)[1...4].join("\n").gsub(/^# /, '')
   exit 1
 end
 
@@ -45,7 +45,7 @@ approvals.each do |approver, licenses|
   rows << ["#{approver} approved", yes_no(licenses.include?(license))]
 end
 
-license_ids = licenses.map { |l| l['id'] }
+license_ids = licenses.map { |l| l['spdx-lcase'] }
 current = license_ids.include?(license)
 rows << ['Current license', yes_no(current)]
 
@@ -53,7 +53,7 @@ rows << :separator
 eligible = !current && spdx && approved_licenses.include?(license)
 rows << ['Eligible', yes_no(eligible)]
 
-puts Terminal::Table.new title: "License: #{license}", rows:
+puts Terminal::Table.new(title: "License: #{license}", rows:)
 puts
 puts "Code search: https://github.com/search?q=#{license}+filename%3ALICENSE&type=Code"
 
