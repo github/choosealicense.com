@@ -8,8 +8,8 @@ how: Create a text file (typically named LICENSE or LICENSE.txt) in the root of 
 
 using:
   Hayabusa: https://github.com/Yamato-Security/hayabusa/blob/main/LICENSE.txt
-  Suzaku: https://github.com/Yamato-Security/suzaku/blob/main/LICENSE.txt
-  Juntei: https://github.com/Yamato-Security/juntei/blob/main/LICENSE
+  Dorothy: https://github.com/bevry/dorothy/blob/master/LICENSE.md
+  QuickRank: https://github.com/hpclab/quickrank/blob/master/LICENSE
 
 permissions:
   - commercial-use
