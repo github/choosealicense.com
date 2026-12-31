@@ -4,7 +4,7 @@ spdx-id: RPL-1.5
 
 description: Permissions of this copyleft license are conditioned on disclosing source code of extensions when the licensed software is deployed, including internally within an organization or over a network, under the same license. Modifications must be documented, and copyright, license, and attribution notices preserved. Contributors provide an express grant of patent rights.
 
-how: Create a text file (typically named LICENSE or LICENSE.txt) in the root of your source code and copy the text of the license into the file. Include the License Notice from Exhibit A in each source file, and the User-Visible Attribution Notice from Exhibit B in user-visible displays.
+how: Create a text file (typically named LICENSE or LICENSE.txt) in the root of your source code and copy the text of the license into the file. Include the License Notice from Exhibit A in each source file. If a User-Visible Attribution Notice is provided (RPL-1.5 supplies no default notice text), include it in user-visible displays.
 
 using:
   Hayabusa: https://github.com/Yamato-Security/hayabusa/blob/main/LICENSE.txt
